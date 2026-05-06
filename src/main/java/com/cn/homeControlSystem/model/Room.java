@@ -4,21 +4,17 @@ import jakarta.persistence.Entity;
 import jakarta.persistence.GeneratedValue;
 import jakarta.persistence.GenerationType;
 import jakarta.persistence.Id;
-import lombok.*;
+import lombok.AllArgsConstructor;
+import lombok.Data;
+import lombok.NoArgsConstructor;
+import org.springframework.transaction.reactive.GenericReactiveTransaction;
 
-@Data
-/**
- * Add lombok annotations for auto generating constructors, getters and setters.
- * Add proper annotations to make this class as entity.
- **/
 @Entity
-@Getter
-@Setter
+@Data
 @AllArgsConstructor
 @NoArgsConstructor
 public class Room {
 
-    // add proper annotations for mapping a property as id.
     @Id
     @GeneratedValue(strategy = GenerationType.AUTO)
     private Integer id;
